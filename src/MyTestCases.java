@@ -63,7 +63,7 @@ public class MyTestCases {
 		// driver.navigate().to("https://automationteststore.com/index.php?rt=account/create");
 
 	}
-//Explain
+//LOLO
 	@Test(priority = 2, enabled = false)
 	public void updateData() throws SQLException {
 
